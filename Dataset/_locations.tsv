@@ -1,0 +1,15 @@
+# Dialect locations for the annotator map: one row per dialect .igt file (tab-separated).
+# Standard.igt has no row
+file	name	lat	lon
+Darab.igt	Darab	28.755	54.552
+Esfahan.igt	Esfahan	32.672	51.680
+Hafshejan.igt	Hafshejan	32.229	50.795
+Mariwan.igt	Mariwan	35.520	46.188
+Tehran.igt	Tehran	35.689	51.389
+Qaen.igt  Qaen	33.738	59.182
+Yazd.igt	Yazd	31.889	54.35
+Daregaz.igt	Daregaz	37.445	59.113
+Sabzevar.igt	Sabzevar	36.213	57.682
+Tabas.igt	Tabas	33.602	56.923
+Qaen.igt	Qaen	33.738	59.182
+Kermanshah.igt	Kermanshah	34.326	47.073

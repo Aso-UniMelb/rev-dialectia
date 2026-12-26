@@ -1,0 +1,613 @@
+@ Daregaz
+
+\i 2.1 [OK]
+\t la kalē ma mērıkak habu kʊ nāvē wi ali bu
+\m la kal-ē ma mērık-ak habu kʊ nāv-ē wi ali bu
+\g in village-EZ.M 1PL.OBL man-IND be.PST.3SG COMP name-EZ.M 3SG.M.OBL Ali be.PST.3SG
+\l In our village, there was a man whose name was Ali.
+\f n.loc+pro1.pl.poss[0,1,2,3], h.indef.s.rc[4,5], predex[6], #rc, compl[7], n+pro.h.poss[8,9,10], prop.h[11], cop[12]
+\p ADP NOUN PRON NOUN VERB SCONJ NOUN PRON PROPN AUX
+\d 2:case 5:obl 2:nmod:poss 5:nsubj 0:root 9:mark 9:nsubj 7:nmod:poss 4:acl:relcl 9:cop
+
+\i 2.2 [OK]
+\t ali dʊ xızānē xwa habun lāwıkak u kačıkak
+\m ali dʊ xızān-ē xwa habu-n lāwık-ak u kačık-ak
+\g Ali two child-EZ.M REFL have.PST-3PL son-IND and daughter-IND
+\l Ali had two children: a boy and a girl.
+\f prop.h.def.sa[0], pred.poss[5,6], num+h.pl.indef[1,2,3,4], h.indef[7,8], f.indef[9,10,11]
+\p PROPN NUM NOUN PRON VERB NOUN CCONJ NOUN
+\d 5:nsubj 3:nummod 5:obj 3:nmod:poss 0:root 3:appos 8:cc 6:conj
+
+\i 2.3 [OK]
+\t royak liwık bı kačıkē rā got
+\m roy-ak liwık bı kačık-ē rā got
+\g day-IND boy.DEF.OBL to girl.DEF-OBL.F to say.PST.3SG
+\l One day, the boy said to the girl:
+\f h.def.sa[2], vpred[7], f.def.g[3,4,5,6]
+\p NOUN NOUN ADP NOUN ADP VERB
+\d 6:obl:tmod 6:nsubj 4:case 6:obl 4:case 0:root
+
+\i 2.4 [OK]
+\t ma hamēša la vi kalā zındagi kıriya
+\m ma hamēša la vi kalā zındagi kır-i-ya
+\g 1PL.OBL always in this.OBL village life do.PST-PRF-3SG
+\l We have always lived in this village.
+\f pro1.pl.sa[0], vpred[5,6,7,8], dem+n.loc[2,3,4]
+\p PRON ADV ADP DET NOUN NOUN VERB
+\d 7:nsubj 7:advmod 5:case 5:det 7:obl 7:compound:lvc 0:root
+
+\i 2.5 [OK]
+\t da-xwāz-i šahr-ak-a gır bı-win-i
+\m da-xwāz-i šahr-ak-a gır bı-win-i
+\g IPFV-want.PRS-2SG city-IND-EZ big SBJV-see.PRS-2SG
+\l Would you like to see a big city?
+\f #q, pro2.a, want[0,1,2], vpred[7,8,9], adj+n.indef.p[3,4,5,6]
+\p AUX NOUN ADJ VERB
+\d 4:aux 4:obj 2:amod 0:root
+
+\i 2.6 [OK]
+\t xwang-ā liwık jawāb dā
+\m xwang-ā liwık jawāb dā
+\g sister-EZ.F boy.DEF.OBL answer give.PST.3SG
+\l The boy's sister answered,
+\f h.def.poss+f.kin.def.sa[0,1,2], vpred[3,4]
+\p NOUN NOUN NOUN VERB
+\d 4:nsubj 1:nmod:poss 4:compound:lvc 0:root
+
+\i 2.7 [OK]
+\t nā xwašē mın ža kalē kʊ am lē zındıgi dakın tē
+\m nā xwaš-ē mın ža kal-ē kʊ am l=ē zındıgi da-k-ın tē
+\g no pleasant-EZ.M 1SG.OBL from village-IND COMP 1PL in=that life IPFV-do.PRS-1PL come.PRS.1SG
+\l No, I like the village where we live.
+\f pro1.sa, vpred[11,12,13,14], n.def.rc[5,6], #rc, compl[7], pro1.pl.sa[8], pro.loc[9,10], vpred[1,2,3,4,15]
+\p INTJ ADJ PRON ADP NOUN SCONJ PRON ADP PRON NOUN VERB VERB
+\d 12:discourse 12:compound:lvc 2:nmod:poss 5:case 12:obl 11:mark 11:nsubj 9:case 11:obl 11:compound:lvc 5:acl:relcl 0:root
+
+\i 2.8 [OK]
+\t xalk-ē kʊ la vırā zındagi da-k-ın pır samimina
+\m xalk-ē kʊ la vırā zındagi da-k-ın pır samimi=na
+\g people-IND COMP in here life IPFV-do.PRS-3PL very warm=COP.3PL
+\l The people who live here are very friendly.
+\f h.pl.def.rc.s[0,1], #rc, compl[2], adv.loc[3,4], vpred[5,6,7,8], adv[9], adj+h.pl[10], cop[11]
+\p NOUN SCONJ ADP ADV NOUN VERB ADV NOUN AUX
+\d 8:nsubj 6:mark 4:case 6:obl 6:compound:lvc 1:acl:relcl 8:advmod 0:root 8:cop
+
+\i 3.1 [OK]
+\t lāwıkē jawān tara wē xāniyā gır
+\m lāwık-ē jawān tar-a wē xāni-yā gır
+\g boy.DEF-EZ.M young IPFV.go.PRS-3SG that.OBL house.DEF-EZ.F big
+\l The young boy is going to that big house.
+\f adj+h.s[0,1,2], vpred[3,4], dem+adj+n.g[5,6,7,8]
+\p NOUN ADJ VERB DET NOUN ADJ
+\d 3:nsubj 1:amod 0:root 5:det 3:obl 5:amod
+
+\i 3.2 [OK]
+\t kačıkā jawān la madrasēya
+\m kačık-ā jawān la madras-ē=ya
+\g girl.DEF-EZ.F young in school-OBL=COP.3SG
+\l The young girl is at school.
+\f adj+f.s[0,1,2], cop[6], n.loc[3,4,5]
+\p NOUN ADJ ADP NOUN AUX
+\d 0:root 1:amod 4:case 1:obl 1:cop
+
+\i 3.3 [OK]
+\t lāwıkēna jawān sā ali kıtāwē dakıřın
+\m lāwık-ēna jawān sā ali kıtāw-ē da-kıř-ın
+\g boy-PL.EZ young for Ali book-OBL IPFV-buy.PRS-3PL
+\l The young boys are buying books for Ali.
+\f adj+h.pl.a[0,1,2], vpred[7,8,9], n.pl.p[5,6], prop.h.g[3,4]
+\p NOUN ADJ ADP PROPN NOUN VERB
+\d 6:nsubj 1:amod 4:case 6:obl 6:obj 0:root
+
+\i 3.4 [OK]
+\t kačıkēna jawān wān qāliyān dašon
+\m kačık-ēna jawān wān qāli-yān da-šo-n
+\g girl-PL.EZ young that.OBL carpet-PL IPFV-wash.PRS-3PL
+\l The young girls are washing those carpets.
+\f adj+f.pl.a[0,1,2], vpred[6,7,8], dem+n.pl.def.p[3,4,5]
+\p NOUN ADJ DET NOUN VERB
+\d 5:nsubj 1:amod 4:det 5:obj 0:root
+
+\i 3.5 [OK]
+\t kačık-ēna jawān māšin-ak di-n
+\m kačık-ēna jawān māšin-ak di-n
+\g girl-PL.EZ young car-IND see.PST-3PL
+\l The young girls saw a car.
+\f adj+f.pl.exp[0,1,2], vpred[5,6], n.indef.p[3,4]
+\p NOUN ADJ NOUN VERB
+\d 4:nsubj 1:amod 4:obj 0:root
+
+\i 3.6 [OK]
+\t vā xāniyā gıra
+\m vā xāni-yā gır=a
+\g this house-this big=COP.3SG
+\l This house is big.
+\f dem+n.def.s[0,1,2], cop[4], adj.pred[3]
+\p DET NOUN ADJ AUX
+\d 2:det 3:nsubj 0:root 3:cop
+
+\i 3.7 [OK]
+\t aw xāniyā ža vi xāniyā gırtıra
+\m aw xāni-yā ža vi xāni-yā gır-tır=a
+\g that house.DEF-this from this.OBL house.DEF-this big-CMPR=COP.3SG
+\l That house is bigger than this house.
+\f dem+n.def.s[0,1,2], cop[9], adj.comp.pred[7,8], dem+n.abl[3,4,5,6]
+\p DET NOUN ADP DET NOUN ADJ AUX
+\d 2:det 6:nsubj 5:case 5:det 6:obl 0:root 6:cop
+
+\i 3.8 [OK]
+\t aw xāniyā ža kʊlla xāniyē kalē gırtıra
+\m aw xāni-yā ža kʊll-a xāni-yē kal-ē gır-tır=a
+\g that house.DEF-that from all-EZ.F house-OBL village-OBL big-CMPR=COP.3SG
+\l That house is the biggest house in the village.
+\f dem+n.def.s[0,1,2], cop[12], adj.super+n.pred[3,4,5,6,7,10,11], n.loc[8,9]
+\p DET NOUN ADP DET NOUN NOUN ADJ AUX
+\d 2:det 7:nsubj 5:case 5:det 7:obl 5:nmod:poss 0:root 7:cop
+
+\i 4.1 [OK]
+\t haspē mın raša
+\m hasp-ē mın raš=a
+\g horse-EZ.M 1SG.OBL black=COP.3SG
+\l My horse is black.
+\f pro1.poss+anim.s[0,1,2], cop[4], adj.pred[3]
+\p NOUN PRON ADJ AUX
+\d 3:nsubj 1:nmod:poss 0:root 3:cop
+
+\i 4.2 [OK]
+\t haspē ta qahwayiya
+\m hasp-ē ta qahwayi=ya
+\g horse-EZ.M 2SG.OBL brown=COP.3SG
+\l Your horse is brown.
+\f pro2.poss+anim.s[0,1,2], cop[4], adj.pred[3]
+\p NOUN PRON ADJ AUX
+\d 3:nsubj 1:nmod:poss 0:root 3:cop
+
+\i 4.3 [OK]
+\t haspē hʊsēn sisa
+\m hasp-ē hʊsēn sis=a
+\g horse-EZ.M Hossein white=COP.3SG
+\l Hoseyn, his horse is white.
+\f prop.h[2], pro.h.poss+anim.s[0,1], cop[4], adj.pred[3]
+\p NOUN PROPN ADJ AUX
+\d 3:nsubj 1:nmod:poss 0:root 3:cop
+
+\i 4.4 [OK]
+\t haspē parisāyē sisa
+\m hasp-ē parisā-yē sis=a
+\g horse-EZ.M Parisa-OBL white=COP.3SG
+\l Parisa, her horse is white.
+\f prop.f[2,3], pro.f.poss+anim.s[0], cop[5], adj.pred[4]
+\p NOUN PROPN ADJ AUX
+\d 3:nsubj 1:nmod:poss 0:root 3:cop
+
+\i 4.5 [OK]
+\t haspē ma raša
+\m hasp-ē ma raš=a
+\g horse-EZ.M 1PL.OBL black=COP.3SG
+\l Our horse is black.
+\f pro1.pl.poss+anim.s[0,1,2], cop[4], adj.pred[3]
+\p NOUN PRON ADJ AUX
+\d 3:nsubj 1:nmod:poss 0:root 3:cop
+
+\i 4.6 [OK]
+\t haspē wa qahwayiya
+\m hasp-ē wa qahwayi=ya
+\g horse-EZ.M 2PL.OBL brown=COP.3SG
+\l Your (plural) horse is brown.
+\f pro2.pl.poss+anim.s[0,1,2], cop[4], adj.pred[3]
+\p NOUN PRON ADJ AUX
+\d 3:nsubj 1:nmod:poss 0:root 3:cop
+
+\i 4.7 [OK]
+\t haspē wān sisa
+\m hasp-ē wān sis=a
+\g horse-EZ.M 3PL.OBL white=COP.3SG
+\l Their horse is white.
+\f pro.pl.poss+anim.s[0,1,2], cop[4], adj.pred[3]
+\p NOUN PRON ADJ AUX
+\d 3:nsubj 1:nmod:poss 0:root 3:cop
+
+\i 4.8 [OK]
+\t sē bırāyē qıčık yē mayramē tarına madrasē
+\m sē bırā-yē qıčık yē mayramē tar-ın=a madras-ē
+\g three brother-EZ small EZ Maryam IPFV.go.PRS-3PL=to school-OBL
+\l Maryam's three small brothers go to school.
+\f prop.f.poss+num+adj+h.kin.pl.s[0,1,2,3,4,5], vpred[6,7], n.g[8,9,10]
+\p NUM NOUN ADJ ADP PROPN VERB ADP NOUN
+\d 2:nummod 6:nsubj 2:amod 5:case 2:nmod:poss 0:root 8:case 6:obl
+
+\i 4.9 [OK]
+\t xāl-ē paymān la šēhr kār da-k-a
+\m xāl-ē paymān la šēhr kār da-k-a
+\g uncle-EZ Peyman in city.OBL work IPFV-do.PRS-3SG
+\l Peyman's maternal uncle works in the city.
+\f prop.h.poss+h.kin.sa[0,1,2], vpred[5,6,7,8], n.loc[3,4]
+\p NOUN PROPN ADP NOUN NOUN VERB
+\d 6:nsubj 1:nmod:poss 4:case 6:obl 6:compound:lvc 0:root
+
+\i 4.10 [OK]
+\t čār čēlıkē mınē raš ravin
+\m čār čēlık-ē mın-ē raš rav-in
+\g four chick-EZ.M 1SG.OBL-EZ.M black run.PST-3PL
+\l My four black chickens escaped.
+\f pro1.poss+num+adj+anim.pl.s[0,1,2,3,4,5], vpred[6,7]
+\p NUM NOUN PRON ADJ VERB
+\d 2:nummod 5:nsubj 2:nmod:poss 2:amod 0:root
+
+\i 4.11 [OK]
+\t hasan bızınēna xwa dafroša
+\m hasan bızın-ēna xwa da-froš-a
+\g Hasan goat-PL.EZ REFL IPFV-sell.PRS-3SG
+\l Hasan sells his goats.
+\f prop.h.a[0], vpred[4,5,6], pro.h.poss+anim.pl.p[1,2,3]
+\p PROPN NOUN PRON VERB
+\d 4:nsubj 4:obj 2:nmod:poss 0:root
+
+\i 4.12 [OK]
+\t šıvin bızınā xwa fırit
+\m šıvin bızın-ā xwa fırit
+\g shepherd.DEF.OBL goat-EZ.F REFL sell.PST.3SG
+\l The shepherd sold his goat.
+\f h.a[0], vpred.t.pst[4], pro.poss+anim.p[1,2,3]
+\p NOUN NOUN PRON VERB
+\d 4:nsubj 4:obj 2:nmod:poss 0:root
+
+\i 4.13 [OK]
+\t bızın-ā šıvin mır
+\m bızın-ā šıvin mır
+\g goat-EZ.F shepherd.DEF.OBL die.PST.3SG
+\l The shepherd's goat died.
+\f h.poss+anim.s[0,1,2], vpred.pst[3]
+\p NOUN NOUN VERB
+\d 3:nsubj 1:nmod:poss 0:root
+
+\i 4.14 [OK]
+\t bızınēna šıvinān mırın
+\m bızın-ēna šıvin-ān mır-ın
+\g goat-PL.EZ shepherd.OBL-PL die.PST-3PL
+\l The shepherds' goats died.
+\f h.pl.poss+anim.pl.s[0,1,2,3], vpred.pst[4,5]
+\p NOUN NOUN VERB
+\d 3:nsubj 1:nmod:poss 0:root
+
+\i 5.1 [OK]
+\t liwık warıs bı čāquyakē bıři
+\m liwık warıs bı čāqu-yakē bıři
+\g boy.DEF.OBL rope with knife-IND cut.PST.3SG
+\l The boy cut the rope with a knife.
+\f h.a[0], vpred.t.pst[5], n.p[1], n.inst[2,3,4]
+\p NOUN NOUN ADP NOUN VERB
+\d 5:nsubj 5:obj 4:case 5:obl 0:root
+
+\i 5.2 [OK]
+\t kačıkē warısān bı čāquyakē bıřin
+\m kačık-ē warıs-ān bı čāqu-yakē bıři-n
+\g girl.DEF-OBL rope-PL with knife-IND.OBL cut.PST-3PL
+\l The girl cut the ropes with a knife.
+\f f.a[0,1], vpred.t.pst[7,8], n.pl.p[2,3], n.inst[4,5,6]
+\p NOUN NOUN ADP NOUN VERB
+\d 5:nsubj 5:obj 4:case 5:obl 0:root
+
+\i 5.3 [OK]
+\t wi dār dā kačıkē
+\m wi dār dā kačık-ē
+\g 3SG.M.OBL wood give.PST.3SG girl.DEF-OBL
+\l He gave the stick to the girl.
+\f pro.h.a[0], vpred.t.pst[2], n.p[1], f.g[3,4]
+\p PRON NOUN VERB NOUN
+\d 3:nsubj 3:obj 0:root 3:obl
+
+\i 5.4 [OK]
+\t aw dārā paymin dā xanımān
+\m aw dār-ā paymin dā xanım-ān
+\g that wood-that Peyman.OBL give.PST.3SG woman-PL
+\l That stick, Peyman gave it to the women.
+\f dem+n.def.p[0,1,2], prop.h.a[3], vpred.t.pst[4], pro.p, f.pl.g[5,6]
+\p DET NOUN PROPN VERB NOUN
+\d 2:det 4:dislocated 4:nsubj 0:root 4:obl
+
+\i 5.5 [OK]
+\t xanımān nānak dā mērık
+\m xanım-ān nān-ak dā mērık
+\g woman-PL bread-DEF give.PST man.DEF
+\l The women gave the bread to the man.
+\f f.pl.a[0,1], vpred.t.pst[4], n.p[2,3], h.g[5]
+\p NOUN NOUN VERB NOUN
+\d 3:nsubj 3:obj 0:root 3:obl
+
+\i 5.6 [OK]
+\t mayramē nān dā mın
+\m mayramē nān dā mın
+\g Maryam.OBL bread give.PST.3SG 1SG.OBL
+\l Maryam gave the bread to me.
+\f prop.f.a[0], vpred.t.pst[2], n.p[1], pro1.g[3]
+\p PROPN NOUN VERB PRON
+\d 3:nsubj 3:obj 0:root 3:obl
+
+\i 5.7 [OK]
+\t ali wa di-yā xwa rā fārsi gap da-k-a
+\m ali wa di-yā xwa rā fārsi gap da-k-a
+\g Ali with mother-EZ.F REFL with Persian speech IPFV-do.PRS-3SG
+\l Ali speaks Persian to his mother.
+\f prop.h.sa[0], vpred[7,8,9,10], n.p[6], pro.h.poss+f.kin.g[1,2,3,4,5]
+\p PROPN ADP NOUN PRON ADP NOUN NOUN VERB
+\d 8:nsubj 3:case 8:obl 3:nmod:poss 3:case 8:obj 8:compound:lvc 0:root
+
+\i 5.8 [OK]
+\t lāwık la širāzē nının
+\m lāwık la širāz-ē nın-ın
+\g boy in Shiraz-OBL NEG.COP-3PL
+\l The boys are not in Shiraz.
+\f h.pl.s[0], cop.neg[4,5], prop.loc[1,2,3]
+\p NOUN ADP PROPN AUX
+\d 3:nsubj 3:case 0:root 3:cop
+
+\i 5.9 [OK]
+\t xızān la āšparzxānēna
+\m xızān la āšparzxānē=na
+\g child in kitchen=COP.3PL
+\l The children are in the kitchen.
+\f h.pl.s[0], cop[3], n.loc[1,2]
+\p NOUN ADP NOUN AUX
+\d 3:nsubj 3:case 0:root 3:cop
+
+\i 5.10 [OK]
+\t sʊruš wa hasan rā tara bāzārē
+\m sʊruš wa hasan rā tar-a bāzār-ē
+\g Soroush with Hasan with IPFV.go.PRS-3SG bazaar-OBL
+\l Soroush is going to the market with Hasan.
+\f prop.h.s[0], vpred[4,5], n.g[6,7], prop.h.com[1,2,3]
+\p PROPN ADP PROPN ADP VERB NOUN
+\d 5:nsubj 3:case 5:obl 3:case 0:root 5:obl
+
+\i 5.11 [OK]
+\t azē ža bāzārē tēm
+\m az=ē ža bāzār-ē tē-m
+\g 1SG=PROG from bazaar-OBL IPFV.come.PRS-1SG
+\l I am coming from the market.
+\f pro1.s[0], vpred[1,5,6], n.abl[2,3,4]
+\p PRON AUX ADP NOUN VERB
+\d 5:nsubj 5:aux 4:case 5:obl 0:root
+
+\i 5.12 [OK]
+\t kačıkaka mın haya
+\m kačık-aka mın haya
+\g daughter-IND.EZ.F 1SG.OBL have.PRS.3SG
+\l I have one daughter.
+\f pro1.sa[2], pred.poss[3], f.kin.indef[0,1]
+\p NOUN PRON VERB
+\d 3:nsubj 1:nmod:poss 0:root
+
+\i 5.13 [OK]
+\t māšinaka mın haya
+\m māšin-aka mın haya
+\g car-IND.EZ 1SG.OBL have.PRS
+\l I have one car.
+\f pro1.sa[2], pred.poss[3], n.indef[0,1]
+\p NOUN PRON VERB
+\d 3:nsubj 1:nmod:poss 0:root
+
+\i 5.14 [OK]
+\t vā yē mına
+\m vā yē mın=a
+\g this EZ.M 1SG.OBL=COP.3SG
+\l This is mine.
+\f dem[0], cop[3], pro1.poss.pred[1,2]
+\p PRON ADP PRON AUX
+\d 2:nsubj 0:root 2:nmod:poss 2:cop
+
+\i 5.15 [OK]
+\t ma ali la bāzārē nadi
+\m ma ali la bāzār-ē na-di
+\g 1PL.OBL Ali in bazaar-OBL NEG-see.PST
+\l We didn't see Ali in the market.
+\f pro1.pl.a[0], vpred.neg.t.pst[5,6], prop.h.p[1], n.loc[2,3,4]
+\p PRON PROPN ADP NOUN VERB
+\d 5:nsubj 5:obj 4:case 5:obl 0:root
+
+\i 5.16 [OK]
+\t az la sıwayān sēvān daxwım
+\m az la sıwa-yān sēv-ān da-xw-ım
+\g 1SG in morning-PL apple-PL IPFV-eat.PRS-1SG
+\l I eat apples in the morning.
+\f pro1.a[0], vpred.t[6,7,8], n.pl.indef.p[4,5], n.loc[1,2,3]
+\p PRON ADP NOUN NOUN VERB
+\d 5:nsubj 3:case 5:obl 5:obj 0:root
+
+\i 5.17 [OK]
+\t azē sēvaki daxwım
+\m az=ē sēv-aki da-xw-ım
+\g 1SG=PROG apple-DEF IPFV-eat.PRS-1SG
+\l I am eating the apple now.
+\f pro1.a[0], vpred.t[1,4,5,6], n.p[2,3]
+\p PRON AUX NOUN VERB
+\d 4:nsubj 4:aux 4:obj 0:root
+
+\i 5.18 [OK]
+\t ali wa wi rā ču kalē
+\m ali wa wi rā ču kal-ē
+\g Ali with 3SG.M.OBL with go.PST.3SG village-OBL
+\l Ali went to the village with him.
+\f prop.h.s[0], vpred.pst[4], n.g[5,6], pro.com[1,2,3]
+\p PROPN ADP PRON ADP VERB NOUN
+\d 5:nsubj 3:case 5:obl 3:case 0:root 5:obl
+
+\i 5.19 [OK]
+\t mayram wa wē rā ču kalē
+\m mayram wa wē rā ču kal-ē
+\g Maryam with 3SG.F.OBL with go.PST.3SG village-OBL
+\l Maryam went to the village with her.
+\f prop.f.s[0], vpred.pst[4], n.g[5,6], pro.com[1,2,3]
+\p PROPN ADP PRON ADP VERB NOUN
+\d 5:nsubj 3:case 5:obl 3:case 0:root 5:obl
+
+\i 5.20 [OK]
+\t waxtā mın sabzi hur dakır mın dastē xwa bıři
+\m waxtā mın sabzi hur da-kır mın dast-ē xwa bıři
+\g when 1SG.OBL herb chopped IPFV-do.PST 1SG.OBL hand-EZ REFL cut.PST
+\l When I was cutting up vegetables, I cut my hand.
+\f pro1.a, vpred.t.pst[3,4,5], n.p[2], n.p[7,8,9], vpred.t.pst[10]
+\p ADV PRON NOUN NOUN VERB PRON NOUN PRON VERB
+\d 5:advmod 5:nsubj 5:obj 5:compound:lvc 9:parataxis 9:nsubj 9:obj 7:nmod:poss 0:root
+
+\i 5.21 [OK]
+\t rızā ža xiyābānē rad dawu kʊ māšinakē dānda wi
+\m rızā ža xiyābān-ē rad da-wu kʊ māšin-akē dānd=a wi
+\g Reza from street-OBL passing IPFV-become.PST.3SG COMP car-IND.OBL.F hit.PST.3SG=to 3SG.M.OBL
+\l As Reza was crossing the road, a car hit him.
+\f prop.s[0], vpred.pst[4,5,6], n.abl[1,2,3], compl[7], n.a[8,9], h.g[11,12], vpred.pst[10]
+\p PROPN ADP NOUN NOUN VERB SCONJ NOUN VERB ADP PRON
+\d 5:nsubj 3:case 5:obl 5:compound:lvc 0:root 8:mark 8:nsubj 5:advcl 10:case 8:obl
+
+\i 5.22 [OK]
+\t sahar wa qātırē ža čē dādakat
+\m sahar wa qātır-ē ža čē dā=da-kat
+\g Sahar with mule-OBL from mountain.OBL down=IPFV-fall.PST.3SG
+\l Sahar was coming down the mountain with the mule.
+\f prop.f.s[0], vpred.pst[7,8], loc[6], n.abl[4,5], anim.com[1,2,3]
+\p PROPN ADP NOUN ADP NOUN ADV VERB
+\d 7:nsubj 3:case 7:obl 5:case 7:obl 7:compound:lvc 0:root
+
+\i 6.1 [OK]
+\t nilufar wa ša daka sēvān bıwina
+\m nilufar wa ša da-k-a sēv-ān bı-win-a
+\g Niloufar with able IPFV-do.PRS-3SG apple-PL SBJV-see.PRS-3SG
+\l Niloufar can see the apples.
+\f prop.f.sa[0], can[1,2,3,4,5], vpred.t[8,9,10], n.pl.p[6,7]
+\p PROPN ADP ADJ AUX NOUN VERB
+\d 6:nsubj 4:compound:prt 4:compound:lvc 6:aux 6:obj 0:root
+
+\i 6.2 [OK]
+\t nilufar wa ša daka zu xāliyān čēbıka
+\m nilufar wa ša da-k-a zu xāli-yān čē=bı-k-a
+\g Niloufar with able IPFV-do.PRS-3SG fast carpet-PL made=SBJV-do.PRS-3SG
+\l Niloufar can weave carpets quickly.
+\f prop.f.a[0], can[1,2,3,4,5], vpred.t[9,10,11,12], n.pl.p[7,8], adv[6]
+\p PROPN ADP ADJ AUX ADV NOUN ADJ VERB
+\d 8:nsubj 4:compound:prt 4:compound:lvc 8:aux 8:advmod 8:obj 8:compound:lvc 0:root
+
+\i 6.3 [OK]
+\t tʊ jawān=i
+\m tʊ jawān=i
+\g 2SG young=COP.2SG
+\l You are young.
+\f pro2.s[0], cop[2], adj.pred[1]
+\p PRON ADJ AUX
+\d 2:nsubj 0:root 2:cop
+
+\i 6.4 [OK]
+\t az jawānım
+\m az jawān=ım
+\g 1SG young=COP.1SG
+\l I am young.
+\f pro1.s[0], cop[2], adj.pred[1]
+\p PRON ADJ AUX
+\d 2:nsubj 0:root 2:cop
+
+\i 6.5 [OK]
+\t la min sāra
+\m la min sār=a
+\g for 1SG cold=COP.3SG
+\l I am cold.
+\f pro1.s.exp[0,1], cop[3], adj.pred[2]
+\p ADP PRON ADJ AUX
+\d 2:case 3:obl:arg 0:root 3:cop
+
+\i 6.6 [OK]
+\t ez bırčima
+\m ez bırči=ma
+\g 1SG hungry=COP.1SG
+\l I am hungry.
+\f pro1.s.exp[0], cop[2], adj.pred[1]
+\p PRON ADJ AUX
+\d 2:nsubj 0:root 2:cop
+
+\i 6.7 [OK]
+\t az bırči nınım
+\m az bırči nın-ım
+\g 1SG hungry NEG.COP-1SG
+\l I am not hungry.
+\f pro1.s.exp[3], cop.neg[2], adj.pred[1]
+\p PRON ADJ AUX
+\d 2:nsubj 0:root 2:cop
+
+\i 6.8 [OK]
+\t zahrāyē čı daxwa
+\m zahrā=yē čı da-xw-a
+\g Zahra=PROG.PRS what IPFV-eat.PRS-3SG
+\l What is Zahra eating?
+\f prop.f.a[0], wh.p[2], vpred.t[1,3,4,5]
+\p PROPN AUX PRON VERB
+\d 4:nsubj 4:aux 4:obj 0:root
+
+\i 6.9 [OK]
+\t la irānē šēr hana
+\m la irān-ē šēr hana
+\g in Iran-OBL lion EXIST.3SG
+\l There are lions in Iran.
+\f anim.gen[3], predex[4], prop.loc[0,1,2]
+\p ADP PROPN NOUN VERB
+\d 2:case 4:obl 4:nsubj 0:root
+
+\i 6.10 [OK]
+\t la irānē šēr hana
+\m la irān-ē šēr hana
+\g in Iran-OBL lion EXIST.3SG
+\l Are there lions in Iran?
+\f #q, anim.gen[3], predex[4], prop.loc[0,1,2]
+\p ADP PROPN NOUN VERB
+\d 2:case 4:obl 4:nsubj 0:root
+
+\i 6.11 [OK]
+\t simāyē dari vakır
+\m simā-yē dari va=kır
+\g Sima-OBL door open=do.PST.3SG
+\l Sima opened the door.
+\f prop.f.a[0,1], vpred.t.pst[3,4], n.p[2]
+\p PROPN NOUN ADJ VERB
+\d 4:nsubj 4:obj 4:compound:lvc 0:root
+
+\i 6.12 [OK]
+\t simāyē dari vakır
+\m simā-yē dari va=kır
+\g Sima-OBL door open=do.PST.3SG
+\l Did Sima open the door?
+\f #q, prop.f.a[0,1], vpred.t.pst[3,4], n.p[2]
+\p PROPN NOUN ADJ VERB
+\d 4:nsubj 4:obj 4:compound:lvc 0:root
+
+\i 6.13 [OK]
+\t kē dari vakır
+\m kē dari va=kır
+\g who door.DEF open=do.PST.3SG
+\l Who opened the door?
+\f wh.h.a[0], vpred.t.pst[2,3], n.p[1]
+\p PRON NOUN ADJ VERB
+\d 4:nsubj 4:obj 4:compound:lvc 0:root
+
+\i 6.14 [OK]
+\t čımā tʊyē sēvē daxwi
+\m čımā tʊ=yē sēv-ē da-xw-i
+\g why 2SG=PROG.PRS apple-DEF.OBL IPFV-eat.PRS-2SG
+\l Why are you eating the apple?
+\f wh[0], pro2.a[1], vpred.t[2,5,6,7], n.p[3,4]
+\p ADV PRON AUX NOUN VERB
+\d 5:advmod 5:nsubj 5:aux 5:obj 0:root
+
+\i 6.15 [OK]
+\t vā čı=ya
+\m vā čı=ya
+\g this what=COP.3SG
+\l What is this?
+\f wh[1], dem.s[0], cop[2]
+\p PRON PRON AUX
+\d 2:nsubj 0:root 2:cop
+
+\i 6.16 [OK]
+\t az nı-zān-ım
+\m az nı-zān-ım
+\g 1SG NEG.IPFV-know.PRS-1SG
+\l I don't know.
+\f pro1.sa, vpred.neg[1,2,3]
+\p PRON VERB
+\d 2:nsubj 0:root
